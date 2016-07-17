@@ -1,1 +1,0 @@
-Dvorak Trainer: Help
