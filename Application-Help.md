@@ -5,8 +5,11 @@ First things first - putting your fingers on the right keys. If you're familiar 
 ![](https://github.com/kemmis/DvorakTrainer/raw/master/docs/finger-positioning.png)
 
 Note that the diagram above is only to show the physical positioning of your fingers with respect to the labels on the keyboard. The letters associated with each key are different then the labels when you're in Dvorak layout.
-## Key Mapping
 
+## Key Mapping
+By default Dvorak Trainer "maps" the typed characters from Qwerty to Dvorak so that you don't have to change the input method on your operating system to the Dvorak keyboard. When the "Map keys to Dvorak" option is enabled, the application assumes you are using the Qwerty input method and when you enter a character, switches out the character for the one that is located in the same physical location on the Dvorak keyboard. For instance if you mash the key labeled 'j', the key that is the same place on a Dvorak keyboard is 't', so Dvorak Trainer swaps in a 't' character instead of a 'j'. 
+
+Alternatively, you can activate the Dvorak input method at the operating system level.
 ## Levels
 
 ## Keyboard Layout
